@@ -27,3 +27,27 @@ const previewResize = new ResizeObserver((entries) => {
 });
 for (const preview of document.querySelectorAll('.embed-preview'))
   previewResize.observe(preview);
+
+function syncPreviews() {
+  const theme = document.documentElement.dataset.theme;
+  for (const frame of document.querySelectorAll('.embed-preview iframe')) {
+    const url = new URL(frame.src);
+    if (url.searchParams.get('theme') !== theme) {
+      url.searchParams.set('theme', theme);
+      frame.src = url.href;
+    }
+  }
+}
+window.addEventListener('whiz:themechange', syncPreviews);
+syncPreviews();
+
+window.addEventListener('whiz:themechange', syncPreviewImages);
+function syncPreviewImages() {
+  const key =
+    document.documentElement.dataset.theme === 'dark'
+      ? 'previewDark'
+      : 'previewLight';
+  for (const image of document.querySelectorAll('img[data-preview-light]'))
+    image.src = image.dataset[key];
+}
+syncPreviewImages();

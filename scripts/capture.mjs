@@ -7,30 +7,39 @@ await mkdir(screenshots, { recursive: true });
 const browser = await chromium.launch();
 try {
   for (const id of ['notebook', 'devlog', 'workshop', 'incident-room']) {
-    for (const mobile of [false, true]) {
-      const context = await browser.newContext({
-        viewport: mobile
-          ? { width: 390, height: 844 }
-          : { width: 1440, height: 1000 },
-        deviceScaleFactor: 1,
-        colorScheme: 'light',
-        reducedMotion: 'reduce',
-      });
-      const page = await context.newPage();
-      const response = await page.goto(`https://whizblog.github.io/${id}/`, {
-        waitUntil: 'networkidle',
-      });
-      if (!response?.ok()) throw new Error(`Preview unavailable: ${id}`);
-      await page.locator('main h1').waitFor();
-      await page.screenshot({
-        path: new URL(`${id}${mobile ? '-mobile' : ''}.jpg`, screenshots)
-          .pathname,
-        type: 'jpeg',
-        quality: 88,
-        fullPage: false,
-      });
-      console.log(`Captured ${id}${mobile ? '-mobile' : ''}`);
-      await context.close();
+    for (const theme of ['light', 'dark']) {
+      for (const mobile of [false, true]) {
+        const context = await browser.newContext({
+          viewport: mobile
+            ? { width: 390, height: 844 }
+            : { width: 1440, height: 1000 },
+          deviceScaleFactor: 1,
+          colorScheme: theme,
+          reducedMotion: 'reduce',
+        });
+        const page = await context.newPage();
+        const response = await page.goto(
+          `https://whizblog.github.io/${id}/?theme=${theme}`,
+          {
+            waitUntil: 'networkidle',
+          },
+        );
+        if (!response?.ok()) throw new Error(`Preview unavailable: ${id}`);
+        await page.locator('main h1').waitFor();
+        await page.screenshot({
+          path: new URL(
+            `${id}${theme === 'dark' ? '-dark' : ''}${mobile ? '-mobile' : ''}.jpg`,
+            screenshots,
+          ).pathname,
+          type: 'jpeg',
+          quality: 88,
+          fullPage: false,
+        });
+        console.log(
+          `Captured ${id}${theme === 'dark' ? '-dark' : ''}${mobile ? '-mobile' : ''}`,
+        );
+        await context.close();
+      }
     }
   }
   const build = spawn(process.execPath, ['scripts/build.mjs'], {

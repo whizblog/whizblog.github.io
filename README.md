@@ -27,3 +27,7 @@ Enable GitHub Pages with **GitHub Actions** as its source. The Pages workflow ch
 Public demos use original fixture content. Normal Whiz-connected server/build workflows are documented in each starter. The private Whiz platform code is not part of this repository.
 
 Code, original text, and screenshots of the included original sample content are MIT licensed.
+
+## Appearance
+
+Use the visible **Light** and **Dark** controls. The first visit follows the operating system; an explicit choice is saved for this starter and retained across pages and reloads. Theme controls work even when browser storage is unavailable. A `?theme=light` or `?theme=dark` URL temporarily selects a theme without overwriting a saved choice, which also lets gallery previews match their surrounding theme.

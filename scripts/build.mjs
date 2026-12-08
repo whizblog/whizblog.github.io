@@ -4,6 +4,9 @@ const catalog = JSON.parse(
   await readFile(new URL('../catalog.json', import.meta.url), 'utf8'),
 );
 validateCatalog(catalog);
+const previewOrigin = new URL(
+  process.env.PREVIEW_ORIGIN || 'https://whizblog.github.io',
+).origin;
 const escape = (value) =>
   String(value).replace(
     /[&<>"']/g,
@@ -14,7 +17,7 @@ const escape = (value) =>
   );
 const available = new Set();
 for (const item of catalog) {
-  for (const suffix of ['', '-mobile']) {
+  for (const suffix of ['', '-mobile', '-dark', '-dark-mobile']) {
     const name = `${item.id}${suffix}`;
     try {
       const bytes = await readFile(
@@ -29,16 +32,16 @@ for (const item of catalog) {
   }
 }
 const preview = (id, name) =>
-  available.has(id)
-    ? `<img src="/assets/screenshots/${id}.jpg" width="1440" height="1000" loading="lazy" alt="${escape(name)} homepage with the included sample content" />`
-    : `<span class="embed-preview" aria-hidden="true"><iframe src="https://whizblog.github.io/${id}/" title="${escape(name)} live preview" loading="lazy" tabindex="-1"></iframe></span>`;
+  available.has(id) && available.has(id + '-dark')
+    ? `<img src="/assets/screenshots/${id}.jpg" width="1440" height="1000" data-preview-light="/assets/screenshots/${id}.jpg" data-preview-dark="/assets/screenshots/${id}-dark.jpg" loading="lazy" alt="${escape(name)} homepage with the included sample content" />`
+    : `<span class="embed-preview" aria-hidden="true"><iframe src="${previewOrigin}/${id}/" title="${escape(name)} live preview" loading="lazy" tabindex="-1"></iframe></span>`;
 const cards = catalog
   .map(
     (
       item,
     ) => `<article class="starter" data-category="${item.category}" id="${item.id}">
  <a class="preview ${item.color}" href="/${item.id}/" aria-label="Open the ${escape(item.name)} live demo"><span class="window-bar" aria-hidden="true"><span class="window-dots"><i></i><i></i><i></i></span><span>${item.id}.whiz-demo</span></span>${preview(item.id, item.name)}</a>
- <div class="starter-body"><div class="starter-meta"><span>${item.stack}</span><span>${item.category === 'blog' ? 'Blog' : 'Codelab'}</span><span>MIT</span></div><div class="starter-title"><h3>${escape(item.name)}</h3>${available.has(item.id + '-mobile') ? `<a class="mobile-view" href="/assets/screenshots/${item.id}-mobile.jpg" aria-label="View the ${escape(item.name)} mobile screenshot">Mobile view</a>` : ''}</div><p class="subtitle">${escape(item.subtitle)}</p><p class="description">${escape(item.description)}</p><ul class="patterns">${item.patterns.map((p) => `<li>${escape(p)}</li>`).join('')}</ul><div class="card-actions"><a class="button small" href="/${item.id}/">Try live demo</a><a class="source" href="https://github.com/whizblog/${item.id}">View source</a><a class="template-link" href="https://github.com/new?template_name=${item.id}&amp;template_owner=whizblog">Use template</a></div></div>
+ <div class="starter-body"><div class="starter-meta"><span>${item.stack}</span><span>${item.category === 'blog' ? 'Blog' : 'Codelab'}</span><span>MIT</span><span>${escape(item.design)}</span></div><div class="starter-title"><h3>${escape(item.name)}</h3>${available.has(item.id + '-mobile') ? `<a class="mobile-view" href="/assets/screenshots/${item.id}-mobile.jpg" aria-label="View the ${escape(item.name)} mobile screenshot">Mobile view</a>` : ''}</div><p class="subtitle">${escape(item.subtitle)}</p><p class="description">${escape(item.description)}</p><ul class="patterns">${item.patterns.map((p) => `<li>${escape(p)}</li>`).join('')}</ul><div class="card-actions"><a class="button small" href="/${item.id}/">Try live demo</a><a class="source" href="https://github.com/whizblog/${item.id}">View source</a><a class="template-link" href="https://github.com/new?template_name=${item.id}&amp;template_owner=whizblog">Use template</a></div></div>
  </article>`,
   )
   .join('\n');
