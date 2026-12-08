@@ -1,21 +1,25 @@
-const filters = document.querySelector('.filters');
-if (filters) {
-  filters.hidden = false;
-  const buttons = [...filters.querySelectorAll('button')];
+const controls = document.querySelector('[data-gallery-controls]');
+if (controls) {
+  controls.hidden = false;
+  const search = document.getElementById('starter-search');
+  const category = document.getElementById('starter-category');
   const cards = [...document.querySelectorAll('.starter')];
-  for (const button of buttons)
-    button.addEventListener('click', () => {
-      const category = button.dataset.filter;
-      for (const control of buttons)
-        control.setAttribute('aria-pressed', String(control === button));
-      let visible = 0;
-      for (const card of cards) {
-        card.hidden = category !== 'all' && card.dataset.category !== category;
-        if (!card.hidden) visible++;
-      }
-      document.getElementById('result-count').textContent =
-        `${visible} starters to explore`;
-    });
+  function filter() {
+    const query = search.value.trim().toLowerCase();
+    let count = 0;
+    for (const card of cards) {
+      card.hidden = !(
+        card.dataset.search.includes(query) &&
+        (category.value === 'all' || card.dataset.category === category.value)
+      );
+      if (!card.hidden) count++;
+    }
+    document.getElementById('result-count').textContent =
+      count + ' ' + (count === 1 ? 'starter' : 'starters') + ' to explore';
+    document.getElementById('empty-search').hidden = count > 0;
+  }
+  search.addEventListener('input', filter);
+  category.addEventListener('change', filter);
 }
 
 const previewResize = new ResizeObserver((entries) => {

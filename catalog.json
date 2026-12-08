@@ -46,5 +46,91 @@
     ],
     "color": "night",
     "design": "Incident console"
+  },
+  {
+    "id": "release-notes",
+    "name": "Release Notes",
+    "category": "product",
+    "subtitle": "Progress, one release at a time.",
+    "description": "A product changelog with a chronological timeline, expandable release notes, and filters for channels and change types.",
+    "patterns": [
+      "Release metadata",
+      "Typed change filters",
+      "Expandable notes"
+    ],
+    "design": "Product timeline",
+    "color": "release",
+    "stack": "Astro"
+  },
+  {
+    "id": "letters",
+    "name": "Letters",
+    "category": "personal",
+    "subtitle": "A little correspondence. A slower read.",
+    "description": "An inbox of personal letters, a full stationery reader, and an archive ordered by issue rather than blog categories.",
+    "patterns": [
+      "Issue-based archive",
+      "Letterbox navigation",
+      "Stationery reader"
+    ],
+    "design": "Postal correspondence",
+    "color": "letters",
+    "stack": "Astro"
+  },
+  {
+    "id": "folio",
+    "name": "Folio",
+    "category": "personal",
+    "subtitle": "Ideas into good things.",
+    "description": "A graphic portfolio with oversized type, an asymmetric project grid, original artwork, and full case studies.",
+    "patterns": [
+      "Project metadata",
+      "Discipline filters",
+      "Visual case studies"
+    ],
+    "design": "Graphic studio",
+    "color": "folio",
+    "stack": "Astro"
+  },
+  {
+    "id": "supper-club",
+    "name": "Supper Club",
+    "category": "business",
+    "subtitle": "Come hungry. Stay a little.",
+    "description": "A restaurant landing page with an illustrated welcome, a seasonal menu, combined dietary filters, and opening hours.",
+    "patterns": [
+      "Menu categories",
+      "Prices & dietary fields",
+      "Dish detail pages"
+    ],
+    "design": "Neighborhood bistro",
+    "color": "supper",
+    "stack": "Astro"
+  },
+  {
+    "id": "fieldguide",
+    "name": "Fieldguide",
+    "category": "reference",
+    "subtitle": "Look a little closer.",
+    "description": "An illustrated urban reference library with live search, habitat filters, and connected entries for further reading.",
+    "patterns": [
+      "Searchable collection",
+      "Related entries",
+      "Illustrated reference"
+    ],
+    "design": "Illustrated field guide",
+    "color": "guide",
+    "stack": "Astro"
+  },
+  {
+    "id": "gather",
+    "name": "Gather",
+    "category": "events",
+    "subtitle": "A day for curious people.",
+    "description": "An event poster becomes a two-track agenda with sessions grouped by time and a dedicated page for every talk.",
+    "patterns": ["Timed sessions", "Track filters", "Speaker pages"],
+    "design": "Festival poster",
+    "color": "gather",
+    "stack": "Astro"
   }
 ]

@@ -10,6 +10,19 @@ Each starter demonstrates a different reader experience. New samples should intr
 | Incident Room | Briefing desk, evidence panels, persistent decision trail | Monospace headings, angular frames, prominent action borders                      | Amber dossier paper; dark operations console       |
 | Gallery       | Collection overview and comparative live previews         | Green identity, open grid, compact source/template actions                        | Botanical green and neutral surfaces in both modes |
 
+## Six additional content experiences
+
+| Starter       | Layout                                                | Rendering model                                                                | Visual language                                                       |
+| ------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
+| Release Notes | Filter rail and dated timeline                        | Typed changes, channel filters, inline expandable notes and release permalinks | Cool product interface, orbital line art, soft badges                 |
+| Letters       | Letterbox beside a full letter                        | Issue order, selected correspondence, previous/next issues                     | Postal stationery, serif body, monospaced annotations, blue ink       |
+| Folio         | Oversized type and asymmetric project grid            | Disciplines, original covers, role/deliverables and case studies               | Graphic studio, sharp borders, expressive scale, lime accents         |
+| Supper Club   | Illustrated welcome, menu columns, arched visit panel | Menu categories, prices in cents, combined dietary filters, dish pages         | Neighborhood bistro, warm burgundy, serif italics, table illustration |
+| Fieldguide    | Persistent search rail, illustrated reference cards   | Live search, habitat categories, validated related-entry links                 | Urban field notebook, forest green, line drawings, specimen panels    |
+| Gather        | Festival poster followed by a time-grouped agenda     | Parallel tracks, timezone-aware session times, speakers and session pages      | Coral and plum, large compressed type, ticket shapes, strong rules    |
+
+These are original implementations. Hexo's theme gallery is a reference for collection breadth, not a source of copied theme code or assets.
+
 ## Shared behavior, independent identity
 
 - Every sample and the gallery exposes visible Light and Dark buttons, follows the system on first visit, and saves its own explicit preference.

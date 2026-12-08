@@ -2,7 +2,7 @@
 
 The public sample gallery at **https://whizblog.github.io/**.
 
-Four independently maintained, MIT-licensed starters: [Notebook](https://github.com/whizblog/notebook), [Devlog](https://github.com/whizblog/devlog), [Workshop](https://github.com/whizblog/workshop), and [Incident Room](https://github.com/whizblog/incident-room).
+Ten independently maintained, MIT-licensed starters: [Notebook](https://github.com/whizblog/notebook), [Devlog](https://github.com/whizblog/devlog), [Workshop](https://github.com/whizblog/workshop), [Incident Room](https://github.com/whizblog/incident-room), [Release Notes](https://github.com/whizblog/release-notes), [Letters](https://github.com/whizblog/letters), [Folio](https://github.com/whizblog/folio), [Supper Club](https://github.com/whizblog/supper-club), [Fieldguide](https://github.com/whizblog/fieldguide), and [Gather](https://github.com/whizblog/gather).
 
 ## Develop
 
@@ -16,7 +16,7 @@ Edit `site/` for the gallery, and `catalog.json` for the starter descriptions. T
 
 ## Screenshots
 
-`site/assets/screenshots/` is the destination for reviewed desktop and mobile captures. Until captures are added, the gallery renders live embedded previews. No placeholder or generated images are presented as screenshots. The manual **Capture previews** workflow uses Playwright against the four public GitHub Pages demos and a local build of this gallery, and uploads a `preview-screenshots` artifact for review. It does not commit or publish the images automatically.
+`site/assets/screenshots/` is the destination for reviewed desktop and mobile captures. Until captures are added, the gallery renders live embedded previews. No placeholder or generated images are presented as screenshots. The manual **Capture previews** workflow uses Playwright against all public GitHub Pages demos in the catalog and a local build of this gallery, and uploads a `preview-screenshots` artifact for review. It does not commit or publish the images automatically.
 
 Download the artifact, review it, copy its screenshots into `site/assets/screenshots/`, and commit the updated images. Run the workflow after changes that affect a sample's appearance.
 
@@ -31,3 +31,5 @@ Code, original text, and screenshots of the included original sample content are
 ## Appearance
 
 Use the visible **Light** and **Dark** controls. The first visit follows the operating system; an explicit choice is saved for this starter and retained across pages and reloads. Theme controls work even when browser storage is unavailable. A `?theme=light` or `?theme=dark` URL temporarily selects a theme without overwriting a saved choice, which also lets gallery previews match their surrounding theme.
+
+See [DESIGN.md](DESIGN.md) for the ten visual directions and standards for future samples.

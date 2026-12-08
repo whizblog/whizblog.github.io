@@ -1,12 +1,14 @@
 import { chromium } from 'playwright';
-import { mkdir } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 const screenshots = new URL('../site/assets/screenshots/', import.meta.url);
 await mkdir(screenshots, { recursive: true });
 const browser = await chromium.launch();
 try {
-  for (const id of ['notebook', 'devlog', 'workshop', 'incident-room']) {
+  for (const { id } of JSON.parse(
+    await readFile(new URL('../catalog.json', import.meta.url), 'utf8'),
+  )) {
     for (const theme of ['light', 'dark']) {
       for (const mobile of [false, true]) {
         const context = await browser.newContext({
