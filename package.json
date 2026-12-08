@@ -1,0 +1,21 @@
+{
+  "name": "whiz-starters-gallery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "capture:screenshots": "node scripts/capture.mjs"
+  },
+  "devDependencies": {
+    "prettier": "3.10.2",
+    "playwright": "1.65.2"
+  }
+}

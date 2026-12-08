@@ -1,0 +1,46 @@
+[
+  {
+    "id": "notebook",
+    "name": "Notebook",
+    "category": "blog",
+    "stack": "Astro",
+    "subtitle": "A quiet place for your words.",
+    "description": "A typography-first publication for essays, field notes, and an independent corner of the internet.",
+    "patterns": ["Build-time API reads", "Tags & archives", "RSS & sitemap"],
+    "color": "paper"
+  },
+  {
+    "id": "devlog",
+    "name": "Devlog",
+    "category": "blog",
+    "stack": "Astro",
+    "subtitle": "The decisions behind the code.",
+    "description": "An engineering blog with readable code, ordered article series, and space to document what you make.",
+    "patterns": ["Series metadata", "Code articles", "Ordered navigation"],
+    "color": "terminal"
+  },
+  {
+    "id": "workshop",
+    "name": "Workshop",
+    "category": "learning",
+    "stack": "Next.js",
+    "subtitle": "Turn your knowledge into a course.",
+    "description": "A guided codelab with a course catalog, lesson prerequisites, and progress that stays in your browser.",
+    "patterns": ["Course & lesson models", "Prerequisites", "Local progress"],
+    "color": "sage"
+  },
+  {
+    "id": "incident-room",
+    "name": "Incident Room",
+    "category": "learning",
+    "stack": "Next.js",
+    "subtitle": "A story you can investigate.",
+    "description": "A playable debugging scenario. Follow the evidence, choose your next move, and discover how the story unfolds.",
+    "patterns": [
+      "Metadata relationships",
+      "Branching choices",
+      "Decision history"
+    ],
+    "color": "night"
+  }
+]

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whiz starters — build beyond the blog</title>
+    <meta
+      name="description"
+      content="Explore four open-source Whiz headless starters: blogs, guided codelabs, and an interactive debugging story. Try live demos and make one yours."
+    />
+    <link rel="canonical" href="https://whizblog.github.io/" />
+    <meta property="og:title" content="Write in Whiz. Build beyond the blog." />
+    <meta
+      property="og:description"
+      content="Open-source starters, real previews, and a little inspiration for what to build next."
+    />
+
+    <meta property="og:url" content="https://whizblog.github.io/" />
+    <meta name="theme-color" content="#174a34" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/gallery.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="announcement">
+      A small collection of things you can make with Whiz.
+    </div>
+    <header class="site-header wrap">
+      <a class="wordmark" href="/" aria-label="Whiz starters home"
+        >whiz<span>.</span><span class="wordmark-label">starters</span></a
+      >
+      <nav aria-label="Main">
+        <a href="#starters">Explore</a
+        ><a
+          href="https://docs.whiz.pub/configuration.html#ai-access-headless-mode-landing-page"
+          >Headless docs</a
+        ><a class="github-link" href="https://github.com/whizblog">GitHub</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="spark" aria-hidden="true">✳</span> OPEN SOURCE. READY
+            TO MAKE YOURS.
+          </div>
+          <h1>
+            Write in Whiz.<br /><span
+              >Build beyond<br class="desktop-break" />
+              the blog.</span
+            >
+          </h1>
+          <p>
+            Give your words a different kind of home. Start with a blog, teach a
+            skill, or turn a collection of Markdown into a story people can
+            explore.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#starters">Find your starter</a
+            ><a class="text-link" href="https://whiz.pub">Meet whiz.pub</a>
+          </div>
+          <div class="hero-notes">
+            <span>4 working starters</span><span>MIT licensed</span
+            ><span>No account needed to try</span>
+          </div>
+        </div>
+        <div
+          class="hero-visual"
+          aria-label="Two of the Whiz starter interfaces"
+        >
+          <div class="visual-label">Same Markdown. A new experience.</div>
+          <div class="mini-shot rear">
+            <div class="mini-bar">
+              notebook. <span>essays & field notes</span>
+            </div>
+            <img
+              src="/assets/screenshots/notebook.jpg"
+              width="1440"
+              height="1000"
+              alt="Notebook's light editorial layout"
+            />
+          </div>
+          <div class="mini-shot front">
+            <div class="mini-bar">
+              ◉ INCIDENT ROOM <span>a playable codelab</span>
+            </div>
+            <img
+              src="/assets/screenshots/incident-room.jpg"
+              width="1440"
+              height="1000"
+              alt="Incident Room's dark interactive learning layout"
+            />
+          </div>
+          <div class="visual-footer">
+            <span class="code-symbol" aria-hidden="true">{ }</span
+            ><span
+              >Markdown + metadata<br /><strong
+                >Anything you want to make.</strong
+              ></span
+            >
+          </div>
+        </div>
+      </section>
+      <section
+        class="collection wrap"
+        id="starters"
+        aria-labelledby="collection-title"
+      >
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">THE COLLECTION</span>
+            <h2 id="collection-title">
+              A starting point.<br class="mobile-only" />
+              Your own direction.
+            </h2>
+          </div>
+          <p>Every preview works. Every line is yours to change.</p>
+        </div>
+        <div class="collection-tools">
+          <div class="filters" role="group" aria-label="Filter starters" hidden>
+            <button type="button" data-filter="all" aria-pressed="true">
+              All starters <span>4</span></button
+            ><button type="button" data-filter="blog" aria-pressed="false">
+              Blogs <span>2</span></button
+            ><button type="button" data-filter="learning" aria-pressed="false">
+              Learning <span>2</span>
+            </button>
+          </div>
+          <p id="result-count" aria-live="polite">4 starters to explore</p>
+        </div>
+        <div class="starter-grid"><!-- STARTER_CARDS --></div>
+        <p class="demo-note">
+          Live demos use the included sample content. Follow each starter's
+          README to connect your own Whiz account.
+        </p>
+      </section>
+      <section class="how-it-works">
+        <div class="wrap">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">A LITTLE LESS SETUP</span>
+              <h2>Your content, with room to grow.</h2>
+            </div>
+            <a class="text-link" href="https://docs.whiz.pub/api.html"
+              >Explore the Whiz API</a
+            >
+          </div>
+          <div class="workflow">
+            <div>
+              <div class="workflow-icon" aria-hidden="true">Aa</div>
+              <h3>Keep the writing simple.</h3>
+              <p>
+                Author Markdown in Whiz, publish from your terminal, or work
+                with an AI agent through MCP.
+              </p>
+            </div>
+            <div>
+              <div class="workflow-icon" aria-hidden="true">{ }</div>
+              <h3>Add a little structure.</h3>
+              <p>
+                Use JSON metadata for a series, lesson order, prerequisites, or
+                the choices in a branching story.
+              </p>
+            </div>
+            <div>
+              <div class="workflow-icon" aria-hidden="true">▧</div>
+              <h3>Make the frontend yours.</h3>
+              <p>
+                Use a template, change the design, and deploy on your own host.
+                Whiz keeps your words portable.
+              </p>
+            </div>
+          </div>
+          <div class="closing">
+            <p>
+              Have a different idea?<br /><strong
+                >That is what these are for.</strong
+              >
+            </p>
+            <a class="button light" href="https://github.com/whizblog"
+              >Build with the source</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="wordmark" href="https://whiz.pub">whiz<span>.</span></a>
+      <p>Instant publishing. Unexpected possibilities.</p>
+      <nav aria-label="Footer">
+        <a href="https://whiz.pub">Whiz</a
+        ><a href="https://docs.whiz.pub">Docs</a
+        ><a href="https://github.com/whizblog/whizblog.github.io"
+          >Gallery source</a
+        >
+      </nav>
+    </footer>
+  </body>
+</html>

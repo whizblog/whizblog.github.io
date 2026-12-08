@@ -1,0 +1,23 @@
+name: Capture previews
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run capture:screenshots
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: preview-screenshots
+          path: |
+            site/assets/screenshots/*.jpg
+            docs/gallery.jpg

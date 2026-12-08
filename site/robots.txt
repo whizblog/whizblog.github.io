@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://whizblog.github.io/sitemap.xml
