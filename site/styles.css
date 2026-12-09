@@ -1284,3 +1284,117 @@
     font-size: 16px;
   }
 }
+
+/* Gallery as an interface catalog */
+.collection {
+  padding-top: 28px;
+}
+.catalog-heading {
+  margin-bottom: 25px;
+}
+.catalog-heading h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -2px;
+  margin: 0 0 10px;
+}
+.catalog-heading p {
+  margin: 0;
+  color: var(--muted);
+}
+.gallery-controls {
+  position: relative;
+  top: auto;
+}
+.starter .subtitle {
+  display: none;
+}
+.compare-choice {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.875rem;
+  margin-block: 15px;
+}
+.compare-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  padding: 12px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 12px #0001;
+  margin-bottom: 20px;
+}
+.compare-bar[hidden] {
+  display: none;
+}
+.compare-bar button,
+.compare-toolbar button {
+  font: inherit;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+}
+#compare-dialog {
+  width: 96vw;
+  max-width: none;
+  height: 92vh;
+  max-height: 92vh;
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 20px;
+}
+#compare-dialog::backdrop {
+  background: #0009;
+}
+.compare-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+.compare-toolbar h2 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+#compare-panes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  height: calc(100% - 50px);
+}
+#compare-panes section {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+#compare-panes h3 {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+#compare-panes iframe {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+@media (max-width: 700px) {
+  #compare-panes {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  #compare-panes iframe {
+    min-height: 65vh;
+  }
+  .catalog-heading p {
+    font-size: 0.95rem;
+  }
+}

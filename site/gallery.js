@@ -34,7 +34,9 @@ for (const preview of document.querySelectorAll('.embed-preview'))
 
 function syncPreviews() {
   const theme = document.documentElement.dataset.theme;
-  for (const frame of document.querySelectorAll('.embed-preview iframe')) {
+  for (const frame of document.querySelectorAll(
+    '.embed-preview iframe,[data-compare-frame]',
+  )) {
     const url = new URL(frame.src);
     if (url.searchParams.get('theme') !== theme) {
       url.searchParams.set('theme', theme);
@@ -55,3 +57,44 @@ function syncPreviewImages() {
     image.src = image.dataset[key];
 }
 syncPreviewImages();
+
+const comparisons = [...document.querySelectorAll('[data-compare]')],
+  bar = document.getElementById('compare-bar'),
+  dialog = document.getElementById('compare-dialog');
+function compareSelection() {
+  const selected = comparisons.filter((c) => c.checked);
+  bar.hidden = !selected.length;
+  document.getElementById('compare-count').textContent =
+    selected.length + ' of 2 selected';
+  document.getElementById('open-comparison').disabled = selected.length !== 2;
+  for (const c of comparisons) c.disabled = selected.length === 2 && !c.checked;
+}
+for (const c of comparisons) c.addEventListener('change', compareSelection);
+document.getElementById('clear-comparison').addEventListener('click', () => {
+  comparisons.forEach((c) => (c.checked = false));
+  compareSelection();
+});
+document.getElementById('open-comparison').addEventListener('click', () => {
+  const panes = document.getElementById('compare-panes');
+  panes.replaceChildren();
+  for (const c of comparisons.filter((c) => c.checked)) {
+    const pane = document.createElement('section'),
+      heading = document.createElement('h3'),
+      frame = document.createElement('iframe');
+    heading.textContent = c.dataset.name;
+    frame.title = c.dataset.name + ' interactive demo';
+    frame.dataset.compareFrame = '';
+    frame.src =
+      '/' +
+      c.dataset.compare +
+      '/?theme=' +
+      document.documentElement.dataset.theme;
+    pane.append(heading, frame);
+    panes.append(pane);
+  }
+  dialog.showModal();
+});
+document.getElementById('close-comparison').addEventListener('click', () => {
+  dialog.close();
+  document.getElementById('compare-panes').replaceChildren();
+});

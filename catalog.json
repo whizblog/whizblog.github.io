@@ -4,61 +4,73 @@
     "name": "Notebook",
     "category": "blog",
     "stack": "Astro",
-    "subtitle": "A quiet place for your words.",
-    "description": "A typography-first publication for essays, field notes, and an independent corner of the internet.",
-    "patterns": ["Build-time API reads", "Tags & archives", "RSS & sitemap"],
+    "subtitle": "Read an essay immediately.",
+    "description": "Full-text reading room with an essay index, focus mode, adjustable type, and a saved reading list.",
+    "patterns": [
+      "Focus & text size",
+      "Saved reading list",
+      "In-place essay reader"
+    ],
     "color": "paper",
-    "design": "Editorial journal"
+    "design": "Reading room"
   },
   {
     "id": "devlog",
     "name": "Devlog",
     "category": "blog",
     "stack": "Astro",
-    "subtitle": "The decisions behind the code.",
-    "description": "An engineering blog with readable code, ordered article series, and space to document what you make.",
-    "patterns": ["Series metadata", "Code articles", "Ordered navigation"],
+    "subtitle": "Read the implementation.",
+    "description": "Engineering notes in a file browser with rendered/Markdown views, full-text filtering, and source copy.",
+    "patterns": [
+      "File-browser navigation",
+      "Markdown/source switch",
+      "Full-text filtering"
+    ],
     "color": "terminal",
-    "design": "Technical publication"
+    "design": "Source editor"
   },
   {
     "id": "workshop",
     "name": "Workshop",
     "category": "learning",
     "stack": "Next.js",
-    "subtitle": "Turn your knowledge into a course.",
-    "description": "A guided codelab with a course catalog, lesson prerequisites, and progress that stays in your browser.",
-    "patterns": ["Course & lesson models", "Prerequisites", "Local progress"],
+    "subtitle": "Continue your next lesson.",
+    "description": "A learning dashboard that recommends the next lesson from prerequisites, progress, and available time.",
+    "patterns": [
+      "Time-budget planner",
+      "Prerequisite-aware next lesson",
+      "Device-local progress"
+    ],
     "color": "sage",
-    "design": "Learning workspace"
+    "design": "Curriculum bench"
   },
   {
     "id": "incident-room",
     "name": "Incident Room",
     "category": "learning",
     "stack": "Next.js",
-    "subtitle": "A story you can investigate.",
-    "description": "A playable debugging scenario. Follow the evidence, choose your next move, and discover how the story unfolds.",
+    "subtitle": "The incident starts here.",
+    "description": "A playable debugging console with branching decisions, a revisitable history, and a persistent scratchpad.",
     "patterns": [
-      "Metadata relationships",
-      "Branching choices",
-      "Decision history"
+      "Immediate playable scenario",
+      "Revisitable decision trail",
+      "Investigation scratchpad"
     ],
     "color": "night",
-    "design": "Incident console"
+    "design": "Investigation console"
   },
   {
     "id": "release-notes",
     "name": "Release Notes",
     "category": "product",
-    "subtitle": "Progress, one release at a time.",
-    "description": "A product changelog with a chronological timeline, expandable release notes, and filters for channels and change types.",
+    "subtitle": "Search what changed.",
+    "description": "A compact, dated release ledger with combined filters, text search, and bulk expanded reading.",
     "patterns": [
-      "Release metadata",
-      "Typed change filters",
-      "Expandable notes"
+      "Version & channel filters",
+      "Search release content",
+      "Expand/collapse visible notes"
     ],
-    "design": "Product timeline",
+    "design": "Version ledger",
     "color": "release",
     "stack": "Astro"
   },
@@ -66,14 +78,14 @@
     "id": "letters",
     "name": "Letters",
     "category": "personal",
-    "subtitle": "A little correspondence. A slower read.",
-    "description": "An inbox of personal letters, a full stationery reader, and an archive ordered by issue rather than blog categories.",
+    "subtitle": "Open the latest letter.",
+    "description": "A stationery reader with an archive, in-place letter switching, keyboard navigation, and print view.",
     "patterns": [
-      "Issue-based archive",
-      "Letterbox navigation",
-      "Stationery reader"
+      "Archive & in-place reading",
+      "Keyboard letter navigation",
+      "Print letter"
     ],
-    "design": "Postal correspondence",
+    "design": "Correspondence reader",
     "color": "letters",
     "stack": "Astro"
   },
@@ -81,14 +93,14 @@
     "id": "folio",
     "name": "Folio",
     "category": "personal",
-    "subtitle": "Ideas into good things.",
-    "description": "A graphic portfolio with oversized type, an asymmetric project grid, original artwork, and full case studies.",
+    "subtitle": "See the work first.",
+    "description": "An artwork-first portfolio with a contact sheet, compact project index, discipline filters, and case studies.",
     "patterns": [
-      "Project metadata",
+      "Contact sheet / index views",
       "Discipline filters",
       "Visual case studies"
     ],
-    "design": "Graphic studio",
+    "design": "Contact sheet",
     "color": "folio",
     "stack": "Astro"
   },
@@ -96,14 +108,14 @@
     "id": "supper-club",
     "name": "Supper Club",
     "category": "business",
-    "subtitle": "Come hungry. Stay a little.",
-    "description": "A restaurant landing page with an illustrated welcome, a seasonal menu, combined dietary filters, and opening hours.",
+    "subtitle": "Build a table from the menu.",
+    "description": "A restaurant menu with dietary filters, dish quantities, a running bill, and per-guest cost.",
     "patterns": [
-      "Menu categories",
-      "Prices & dietary fields",
-      "Dish detail pages"
+      "Combined dietary filters",
+      "Table bill calculator",
+      "Per-guest split"
     ],
-    "design": "Neighborhood bistro",
+    "design": "Menu and bill planner",
     "color": "supper",
     "stack": "Astro"
   },
@@ -111,14 +123,14 @@
     "id": "fieldguide",
     "name": "Fieldguide",
     "category": "reference",
-    "subtitle": "Look a little closer.",
-    "description": "An illustrated urban reference library with live search, habitat filters, and connected entries for further reading.",
+    "subtitle": "Record what you notice.",
+    "description": "An illustrated place index with search, observed-place filters, personal field notes, and JSON export.",
     "patterns": [
-      "Searchable collection",
-      "Related entries",
-      "Illustrated reference"
+      "Observed-place checklist",
+      "Persistent field notes",
+      "Export observations"
     ],
-    "design": "Illustrated field guide",
+    "design": "Observation atlas",
     "color": "guide",
     "stack": "Astro"
   },
@@ -126,10 +138,14 @@
     "id": "gather",
     "name": "Gather",
     "category": "events",
-    "subtitle": "A day for curious people.",
-    "description": "An event poster becomes a two-track agenda with sessions grouped by time and a dedicated page for every talk.",
-    "patterns": ["Timed sessions", "Track filters", "Speaker pages"],
-    "design": "Festival poster",
+    "subtitle": "Plan the sessions you’ll attend.",
+    "description": "A timetable with track filters, a saved personal agenda, overlap detection, and calendar export.",
+    "patterns": [
+      "Personal agenda",
+      "Time-conflict detection",
+      "Calendar export"
+    ],
+    "design": "Personal agenda",
     "color": "gather",
     "stack": "Astro"
   },
@@ -138,201 +154,205 @@
     "name": "Switchboard",
     "category": "reference",
     "stack": "Astro",
-    "subtitle": "Good links deserve a better home.",
-    "description": "A curated link directory with collections and a private, browser-local saved list.",
+    "subtitle": "Filter, save, and export links.",
+    "description": "A collection browser with full-text search, saved links, a compact view, and portable JSON lists.",
     "patterns": [
-      "Curated destinations",
-      "Browser-local saved list",
-      "Collection filters"
+      "Saved lists & JSON export",
+      "Collection rail",
+      "Compact directory view"
     ],
     "color": "paper",
-    "design": "Link directory"
+    "design": "Directory browser"
   },
   {
     "id": "decision-desk",
     "name": "Decision Desk",
     "category": "tools",
     "stack": "Astro",
-    "subtitle": "Make the tradeoffs visible.",
-    "description": "A comparison matrix with weighted criteria and transparent client-side ranking.",
+    "subtitle": "Compare within your budget.",
+    "description": "A ranked comparison table with criterion presets, a budget limit, and saved weight configurations.",
     "patterns": [
-      "Weighted criteria",
-      "Transparent ranking",
-      "Comparison matrix"
+      "Budget-aware ranking",
+      "Criterion presets",
+      "Save/restore comparison"
     ],
     "color": "terminal",
-    "design": "Decision matrix"
+    "design": "Decision spreadsheet"
   },
   {
     "id": "roadmap",
     "name": "Roadmap",
     "category": "product",
     "stack": "Astro",
-    "subtitle": "Give your next ideas a place.",
-    "description": "A public roadmap rendered as a four-column board with feature detail dialogs.",
-    "patterns": ["Status-driven columns", "Feature dialogs", "Theme filters"],
+    "subtitle": "Track the work you care about.",
+    "description": "A board and list view of authored feature plans with text/theme filters and a local watch list.",
+    "patterns": [
+      "Board / list views",
+      "Feature search & themes",
+      "Personal watch list"
+    ],
     "color": "sage",
-    "design": "Planning board"
+    "design": "Product planning board"
   },
   {
     "id": "lexicon",
     "name": "Lexicon",
     "category": "reference",
     "stack": "Astro",
-    "subtitle": "A small dictionary for big ideas.",
-    "description": "An alphabetical glossary with expandable definitions and linked concepts.",
+    "subtitle": "Look up a term or test recall.",
+    "description": "An alphabetical reference that switches into recall cards with random terms and hidden definitions.",
     "patterns": [
-      "Alphabetical index",
-      "Expandable definitions",
-      "Related terms"
+      "Alphabetical reference",
+      "Recall-card study mode",
+      "Random term / reveal"
     ],
     "color": "night",
-    "design": "Typographic dictionary"
+    "design": "Dictionary and study deck"
   },
   {
     "id": "mise",
     "name": "Mise",
     "category": "business",
     "stack": "Astro",
-    "subtitle": "Your recipes, ready for the kitchen.",
-    "description": "A recipe binder with ingredient scaling and an uncluttered cooking view.",
+    "subtitle": "Cook from the recipe.",
+    "description": "A recipe station with serving scaling, checked steps, ingredient downloads, and a kitchen timer.",
     "patterns": [
-      "Structured ingredients",
       "Serving-size scaling",
-      "Cooking view"
+      "Persistent cooking steps",
+      "Ingredient list & timer"
     ],
     "color": "paper",
-    "design": "Recipe binder"
+    "design": "Kitchen station"
   },
   {
     "id": "bookshelf",
     "name": "Bookshelf",
     "category": "personal",
     "stack": "Astro",
-    "subtitle": "A reading life, one spine at a time.",
-    "description": "A visual reading shelf with selectable book spines and a review reader.",
+    "subtitle": "Open a book and log progress.",
+    "description": "A shelf of selectable book spines with personal page counts, progress bars, and status filters.",
     "patterns": [
       "Selectable book spines",
-      "Reading-status filters",
-      "Review reader"
+      "Persistent page logs",
+      "Reading progress totals"
     ],
     "color": "terminal",
-    "design": "Reading shelf"
+    "design": "Reading journal"
   },
   {
     "id": "almanac",
     "name": "Almanac",
     "category": "events",
     "stack": "Astro",
-    "subtitle": "Make room for what’s coming.",
-    "description": "A month-grid calendar with day selection and event details authored in Whiz.",
-    "patterns": [
-      "Month-grid calendar",
-      "Date-only event model",
-      "Day selection"
-    ],
+    "subtitle": "Browse dates or read the agenda.",
+    "description": "A date-driven month grid with a linear agenda view, selected-day details, and local-time calendar export.",
+    "patterns": ["Month / agenda views", "Day selection", "Calendar export"],
     "color": "sage",
-    "design": "Calendar planner"
+    "design": "Calendar workspace"
   },
   {
     "id": "soundroom",
     "name": "Soundroom",
     "category": "media",
     "stack": "Astro",
-    "subtitle": "A space to stop and listen.",
-    "description": "An audio collection with playable original synth loops and Markdown liner notes.",
+    "subtitle": "Play the collection.",
+    "description": "A listening console with original bundled audio, track transport, a repeat control, and continuous playback.",
     "patterns": [
-      "Original playable audio",
-      "Track selection",
-      "Markdown liner notes"
+      "Playable original audio",
+      "Previous / next transport",
+      "Continuous collection playback"
     ],
     "color": "night",
-    "design": "Audio listening desk"
+    "design": "Listening console"
   },
   {
     "id": "waypoint",
     "name": "Waypoint",
     "category": "tools",
     "stack": "Astro",
-    "subtitle": "Take the scenic route.",
-    "description": "An illustrated route planner with linked stops and a schematic interactive map.",
+    "subtitle": "Walk the route stop by stop.",
+    "description": "A large schematic map with linked stop notes, cumulative distances, visited markers, and a printed itinerary.",
     "patterns": [
-      "Schematic route map",
-      "Linked stop selection",
-      "Cumulative walk totals"
+      "Map-first route",
+      "Visited-stop tracking",
+      "Printable itinerary"
     ],
     "color": "paper",
-    "design": "Route map"
+    "design": "Map and field itinerary"
   },
   {
     "id": "deck",
     "name": "Deck",
     "category": "media",
     "stack": "Astro",
-    "subtitle": "One thought. One slide.",
-    "description": "A presentation rendered from Whiz posts with slide layouts, keyboard navigation, and speaker notes.",
-    "patterns": ["Typed slide layouts", "Keyboard navigation", "Speaker notes"],
+    "subtitle": "Present the content.",
+    "description": "A slide stage with keyboard navigation, speaker notes, timed auto advance, and printable slides.",
+    "patterns": [
+      "Keyboard & overview",
+      "Timed auto advance",
+      "Print slide deck"
+    ],
     "color": "terminal",
-    "design": "Presentation stage"
+    "design": "Slide stage"
   },
   {
     "id": "tally",
     "name": "Tally",
     "category": "data",
     "stack": "Astro",
-    "subtitle": "Put a year of progress in perspective.",
-    "description": "An annual impact report with period selection and accessible SVG data charts.",
+    "subtitle": "Inspect the numbers.",
+    "description": "A report dashboard with period comparisons, monthly/cumulative charts, exact data tables, and CSV export.",
     "patterns": [
-      "Period selector",
-      "Accessible SVG charts",
-      "Structured metrics"
+      "Year-over-year comparison",
+      "Monthly / cumulative chart",
+      "CSV export"
     ],
     "color": "sage",
-    "design": "Impact report"
+    "design": "Impact dashboard"
   },
   {
     "id": "helpdesk",
     "name": "Helpdesk",
     "category": "reference",
     "stack": "Astro",
-    "subtitle": "A clear path to your next step.",
-    "description": "A support center with a guided issue finder and linked troubleshooting articles.",
+    "subtitle": "Find and track an answer.",
+    "description": "A compact support workspace with a guided diagnosis, shareable searches, and locally saved solved articles.",
     "patterns": [
-      "Guided issue finder",
-      "Searchable articles",
-      "Related reading"
+      "Guided diagnosis",
+      "Shareable search URLs",
+      "Solved-article markers"
     ],
     "color": "night",
-    "design": "Support center"
+    "design": "Support workspace"
   },
   {
     "id": "pitch",
     "name": "Pitch",
     "category": "business",
     "stack": "Astro",
-    "subtitle": "Turn your story into a launch.",
-    "description": "A product landing page assembled from typed Whiz sections with interactive pricing.",
+    "subtitle": "Calculate the plan before reading the pitch.",
+    "description": "A configurable plan page with seat and billing inputs, annual savings, a live quote, and estimate download.",
     "patterns": [
-      "Typed page sections",
-      "Feature tabs",
-      "Billing-period switch"
+      "Seat & billing calculator",
+      "Annual savings comparison",
+      "Downloadable estimate"
     ],
     "color": "paper",
-    "design": "Product campaign"
+    "design": "Plan configurator"
   },
   {
     "id": "workbench",
     "name": "Workbench",
     "category": "reference",
     "stack": "Astro",
-    "subtitle": "Make your API easy to understand.",
-    "description": "A three-pane API reference with endpoint metadata, code tabs, and example responses.",
+    "subtitle": "Build an example request.",
+    "description": "A three-pane API lab with endpoint search, parameter inputs, generated code, and local mock responses.",
     "patterns": [
-      "Endpoint contracts",
-      "Code-language tabs",
-      "Parameter & response views"
+      "Interactive request builder",
+      "Generated code languages",
+      "Local response preview"
     ],
     "color": "terminal",
-    "design": "API reference"
+    "design": "API documentation lab"
   }
 ]
