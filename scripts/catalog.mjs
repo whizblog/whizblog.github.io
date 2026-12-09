@@ -1,6 +1,6 @@
 export function validateCatalog(catalog) {
-  if (!Array.isArray(catalog) || catalog.length < 10)
-    throw new Error('Expected at least ten published starters.');
+  if (!Array.isArray(catalog) || catalog.length < 24)
+    throw new Error('Expected at least twenty-four published starters.');
   const ids = new Set();
   for (const item of catalog) {
     if (
@@ -14,6 +14,9 @@ export function validateCatalog(catalog) {
         'business',
         'reference',
         'events',
+        'tools',
+        'media',
+        'data',
       ].includes(item.category) ||
       !['Astro', 'Next.js'].includes(item.stack) ||
       !Array.isArray(item.patterns) ||

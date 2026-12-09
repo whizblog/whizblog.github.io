@@ -2,7 +2,34 @@
 
 The public sample gallery at **https://whizblog.github.io/**.
 
-Ten independently maintained, MIT-licensed starters: [Notebook](https://github.com/whizblog/notebook), [Devlog](https://github.com/whizblog/devlog), [Workshop](https://github.com/whizblog/workshop), [Incident Room](https://github.com/whizblog/incident-room), [Release Notes](https://github.com/whizblog/release-notes), [Letters](https://github.com/whizblog/letters), [Folio](https://github.com/whizblog/folio), [Supper Club](https://github.com/whizblog/supper-club), [Fieldguide](https://github.com/whizblog/fieldguide), and [Gather](https://github.com/whizblog/gather).
+Twenty-four independently maintained, MIT-licensed starters. Every sample has a distinct reader experience, original fixture content, saved light/dark preferences, and a standalone public template repository.
+
+| Starter                                                    | Experience              | Source                                                |
+| ---------------------------------------------------------- | ----------------------- | ----------------------------------------------------- |
+| [Notebook](https://whizblog.github.io/notebook/)           | Editorial journal       | [Template](https://github.com/whizblog/notebook)      |
+| [Devlog](https://whizblog.github.io/devlog/)               | Technical publication   | [Template](https://github.com/whizblog/devlog)        |
+| [Workshop](https://whizblog.github.io/workshop/)           | Learning workspace      | [Template](https://github.com/whizblog/workshop)      |
+| [Incident Room](https://whizblog.github.io/incident-room/) | Incident console        | [Template](https://github.com/whizblog/incident-room) |
+| [Release Notes](https://whizblog.github.io/release-notes/) | Product timeline        | [Template](https://github.com/whizblog/release-notes) |
+| [Letters](https://whizblog.github.io/letters/)             | Postal correspondence   | [Template](https://github.com/whizblog/letters)       |
+| [Folio](https://whizblog.github.io/folio/)                 | Graphic studio          | [Template](https://github.com/whizblog/folio)         |
+| [Supper Club](https://whizblog.github.io/supper-club/)     | Neighborhood bistro     | [Template](https://github.com/whizblog/supper-club)   |
+| [Fieldguide](https://whizblog.github.io/fieldguide/)       | Illustrated field guide | [Template](https://github.com/whizblog/fieldguide)    |
+| [Gather](https://whizblog.github.io/gather/)               | Festival poster         | [Template](https://github.com/whizblog/gather)        |
+| [Switchboard](https://whizblog.github.io/switchboard/)     | Link directory          | [Template](https://github.com/whizblog/switchboard)   |
+| [Decision Desk](https://whizblog.github.io/decision-desk/) | Decision matrix         | [Template](https://github.com/whizblog/decision-desk) |
+| [Roadmap](https://whizblog.github.io/roadmap/)             | Planning board          | [Template](https://github.com/whizblog/roadmap)       |
+| [Lexicon](https://whizblog.github.io/lexicon/)             | Typographic dictionary  | [Template](https://github.com/whizblog/lexicon)       |
+| [Mise](https://whizblog.github.io/mise/)                   | Recipe binder           | [Template](https://github.com/whizblog/mise)          |
+| [Bookshelf](https://whizblog.github.io/bookshelf/)         | Reading shelf           | [Template](https://github.com/whizblog/bookshelf)     |
+| [Almanac](https://whizblog.github.io/almanac/)             | Calendar planner        | [Template](https://github.com/whizblog/almanac)       |
+| [Soundroom](https://whizblog.github.io/soundroom/)         | Audio listening desk    | [Template](https://github.com/whizblog/soundroom)     |
+| [Waypoint](https://whizblog.github.io/waypoint/)           | Route map               | [Template](https://github.com/whizblog/waypoint)      |
+| [Deck](https://whizblog.github.io/deck/)                   | Presentation stage      | [Template](https://github.com/whizblog/deck)          |
+| [Tally](https://whizblog.github.io/tally/)                 | Impact report           | [Template](https://github.com/whizblog/tally)         |
+| [Helpdesk](https://whizblog.github.io/helpdesk/)           | Support center          | [Template](https://github.com/whizblog/helpdesk)      |
+| [Pitch](https://whizblog.github.io/pitch/)                 | Product campaign        | [Template](https://github.com/whizblog/pitch)         |
+| [Workbench](https://whizblog.github.io/workbench/)         | API reference           | [Template](https://github.com/whizblog/workbench)     |
 
 ## Develop
 
@@ -32,4 +59,4 @@ Code, original text, and screenshots of the included original sample content are
 
 Use the visible **Light** and **Dark** controls. The first visit follows the operating system; an explicit choice is saved for this starter and retained across pages and reloads. Theme controls work even when browser storage is unavailable. A `?theme=light` or `?theme=dark` URL temporarily selects a theme without overwriting a saved choice, which also lets gallery previews match their surrounding theme.
 
-See [DESIGN.md](DESIGN.md) for the ten visual directions and standards for future samples.
+See [DESIGN.md](DESIGN.md) for the twenty-four visual directions and standards for future samples.

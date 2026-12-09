@@ -33,3 +33,24 @@ These are original implementations. Hexo's theme gallery is a reference for coll
 - Validate desktop and narrow layouts, theme persistence, system defaults, and interaction state after navigation. Capture both themes when refreshing preview images.
 
 Each repository includes its own small `public/theme.js` (the gallery uses `site/theme.js`) so a generated starter remains independent of other repositories.
+
+## Fourteen additional interaction-led samples
+
+| Sample        | Design                 | Whiz content becomes                                                                                                                      |
+| ------------- | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Switchboard   | Link directory         | Reference links grouped by collection; save links locally without writing to Whiz.                                                        |
+| Decision Desk | Decision matrix        | Whiz stores the options and criterion scores; the visitor chooses the weights.                                                            |
+| Roadmap       | Planning board         | Status and theme metadata become board columns and filters. There are no pretend votes or backend writes.                                 |
+| Lexicon       | Typographic dictionary | Term metadata drives alphabetical groups, pronunciation labels, and related concepts.                                                     |
+| Mise          | Recipe binder          | Ingredient quantities and servings are structured metadata; recipe notes remain Markdown.                                                 |
+| Bookshelf     | Reading shelf          | Book metadata defines the spines and reading status. Reviews are Markdown. All books are fictional.                                       |
+| Almanac       | Calendar planner       | Date-only event metadata creates deterministic UTC calendar cells, while prose supplies event details.                                    |
+| Soundroom     | Audio listening desk   | Whiz track metadata points to bundled original audio, waveforms, BPM, and mood. Native audio playback requires no service.                |
+| Waypoint      | Route map              | Coordinates, stop order, and walk times in metadata become a schematic route. The town and route are fictional.                           |
+| Deck          | Presentation stage     | Each post is a slide. Kind, order, and layout metadata drive a full-screen presentation.                                                  |
+| Tally         | Impact report          | Whiz stores fictional yearly metrics and chart series alongside Markdown commentary.                                                      |
+| Helpdesk      | Support center         | Topics and symptom metadata power a browser-local guide to relevant published help articles.                                              |
+| Pitch         | Product campaign       | Hero, feature, plan, and question posts become a typed landing page. Pricing and the product are fictional; no purchases are taken.       |
+| Workbench     | API reference          | Method, path, parameters, and response objects render reference pages. Code snippets describe a fictional API and never execute requests. |
+
+The collection now has at least 24 independent templates. Shared integration and theme behavior are deliberate; content composition, reader tasks, and interactions are specific to each sample. All interactive calculations and temporary state remain on the reader’s device. API credentials remain on the build machine.

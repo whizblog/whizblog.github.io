@@ -132,5 +132,207 @@
     "design": "Festival poster",
     "color": "gather",
     "stack": "Astro"
+  },
+  {
+    "id": "switchboard",
+    "name": "Switchboard",
+    "category": "reference",
+    "stack": "Astro",
+    "subtitle": "Good links deserve a better home.",
+    "description": "A curated link directory with collections and a private, browser-local saved list.",
+    "patterns": [
+      "Curated destinations",
+      "Browser-local saved list",
+      "Collection filters"
+    ],
+    "color": "paper",
+    "design": "Link directory"
+  },
+  {
+    "id": "decision-desk",
+    "name": "Decision Desk",
+    "category": "tools",
+    "stack": "Astro",
+    "subtitle": "Make the tradeoffs visible.",
+    "description": "A comparison matrix with weighted criteria and transparent client-side ranking.",
+    "patterns": [
+      "Weighted criteria",
+      "Transparent ranking",
+      "Comparison matrix"
+    ],
+    "color": "terminal",
+    "design": "Decision matrix"
+  },
+  {
+    "id": "roadmap",
+    "name": "Roadmap",
+    "category": "product",
+    "stack": "Astro",
+    "subtitle": "Give your next ideas a place.",
+    "description": "A public roadmap rendered as a four-column board with feature detail dialogs.",
+    "patterns": ["Status-driven columns", "Feature dialogs", "Theme filters"],
+    "color": "sage",
+    "design": "Planning board"
+  },
+  {
+    "id": "lexicon",
+    "name": "Lexicon",
+    "category": "reference",
+    "stack": "Astro",
+    "subtitle": "A small dictionary for big ideas.",
+    "description": "An alphabetical glossary with expandable definitions and linked concepts.",
+    "patterns": [
+      "Alphabetical index",
+      "Expandable definitions",
+      "Related terms"
+    ],
+    "color": "night",
+    "design": "Typographic dictionary"
+  },
+  {
+    "id": "mise",
+    "name": "Mise",
+    "category": "business",
+    "stack": "Astro",
+    "subtitle": "Your recipes, ready for the kitchen.",
+    "description": "A recipe binder with ingredient scaling and an uncluttered cooking view.",
+    "patterns": [
+      "Structured ingredients",
+      "Serving-size scaling",
+      "Cooking view"
+    ],
+    "color": "paper",
+    "design": "Recipe binder"
+  },
+  {
+    "id": "bookshelf",
+    "name": "Bookshelf",
+    "category": "personal",
+    "stack": "Astro",
+    "subtitle": "A reading life, one spine at a time.",
+    "description": "A visual reading shelf with selectable book spines and a review reader.",
+    "patterns": [
+      "Selectable book spines",
+      "Reading-status filters",
+      "Review reader"
+    ],
+    "color": "terminal",
+    "design": "Reading shelf"
+  },
+  {
+    "id": "almanac",
+    "name": "Almanac",
+    "category": "events",
+    "stack": "Astro",
+    "subtitle": "Make room for what’s coming.",
+    "description": "A month-grid calendar with day selection and event details authored in Whiz.",
+    "patterns": [
+      "Month-grid calendar",
+      "Date-only event model",
+      "Day selection"
+    ],
+    "color": "sage",
+    "design": "Calendar planner"
+  },
+  {
+    "id": "soundroom",
+    "name": "Soundroom",
+    "category": "media",
+    "stack": "Astro",
+    "subtitle": "A space to stop and listen.",
+    "description": "An audio collection with playable original synth loops and Markdown liner notes.",
+    "patterns": [
+      "Original playable audio",
+      "Track selection",
+      "Markdown liner notes"
+    ],
+    "color": "night",
+    "design": "Audio listening desk"
+  },
+  {
+    "id": "waypoint",
+    "name": "Waypoint",
+    "category": "tools",
+    "stack": "Astro",
+    "subtitle": "Take the scenic route.",
+    "description": "An illustrated route planner with linked stops and a schematic interactive map.",
+    "patterns": [
+      "Schematic route map",
+      "Linked stop selection",
+      "Cumulative walk totals"
+    ],
+    "color": "paper",
+    "design": "Route map"
+  },
+  {
+    "id": "deck",
+    "name": "Deck",
+    "category": "media",
+    "stack": "Astro",
+    "subtitle": "One thought. One slide.",
+    "description": "A presentation rendered from Whiz posts with slide layouts, keyboard navigation, and speaker notes.",
+    "patterns": ["Typed slide layouts", "Keyboard navigation", "Speaker notes"],
+    "color": "terminal",
+    "design": "Presentation stage"
+  },
+  {
+    "id": "tally",
+    "name": "Tally",
+    "category": "data",
+    "stack": "Astro",
+    "subtitle": "Put a year of progress in perspective.",
+    "description": "An annual impact report with period selection and accessible SVG data charts.",
+    "patterns": [
+      "Period selector",
+      "Accessible SVG charts",
+      "Structured metrics"
+    ],
+    "color": "sage",
+    "design": "Impact report"
+  },
+  {
+    "id": "helpdesk",
+    "name": "Helpdesk",
+    "category": "reference",
+    "stack": "Astro",
+    "subtitle": "A clear path to your next step.",
+    "description": "A support center with a guided issue finder and linked troubleshooting articles.",
+    "patterns": [
+      "Guided issue finder",
+      "Searchable articles",
+      "Related reading"
+    ],
+    "color": "night",
+    "design": "Support center"
+  },
+  {
+    "id": "pitch",
+    "name": "Pitch",
+    "category": "business",
+    "stack": "Astro",
+    "subtitle": "Turn your story into a launch.",
+    "description": "A product landing page assembled from typed Whiz sections with interactive pricing.",
+    "patterns": [
+      "Typed page sections",
+      "Feature tabs",
+      "Billing-period switch"
+    ],
+    "color": "paper",
+    "design": "Product campaign"
+  },
+  {
+    "id": "workbench",
+    "name": "Workbench",
+    "category": "reference",
+    "stack": "Astro",
+    "subtitle": "Make your API easy to understand.",
+    "description": "A three-pane API reference with endpoint metadata, code tabs, and example responses.",
+    "patterns": [
+      "Endpoint contracts",
+      "Code-language tabs",
+      "Parameter & response views"
+    ],
+    "color": "terminal",
+    "design": "API reference"
   }
 ]
